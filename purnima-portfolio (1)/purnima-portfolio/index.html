@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purnima Adhikari — Robotics &amp; AI Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- signal trace cursor canvas background -->
+<div class="bg-grid"></div>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#landing" class="logo">PA<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#achievements">Awards</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ============ LANDING ============ -->
+<section id="landing">
+  <div class="signal-bg" aria-hidden="true">
+    <svg id="heroWave" viewBox="0 0 1200 300" preserveAspectRatio="none">
+      <path id="heroWavePath" d="" />
+    </svg>
+  </div>
+  <div class="landing-content">
+    <div class="eyebrow mono">ROBOTICS &amp; AI · TIET PATIALA</div>
+    <h1 class="hero-name">Purnima<br>Adhikari</h1>
+    <div class="hero-designations mono"><span class="hero-designations-big">Robotics &amp; AI</span> Engineer&ensp;/&ensp;ML Researcher&ensp;/&ensp;GET Intern @ Jindal Steel &amp; Power</div>
+    <p class="hero-intro">I turn noisy signals into deliberate motion — EMG classifiers, vision-guided robotic arms, and a published IEEE paper, all built along the way.</p>
+    <div class="hero-ctas">
+      <a href="#about" class="btn btn-primary">Learn More About Me</a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/Purnima240" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon" style="--d:0s">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.221-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.026 2.747-1.026.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/purnima-adhikari-b15166296" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon" style="--d:0.1s">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8.34 18.34V10H5.67v8.34h2.67zM7 8.6a1.54 1.54 0 100-3.08 1.54 1.54 0 000 3.08zM18.34 18.34v-4.6c0-2.46-1.31-3.6-3.06-3.6-1.41 0-2.04.78-2.39 1.32v-1.13h-2.66c.03.7 0 8.01 0 8.01h2.66v-4.48c0-.24.02-.48.09-.65.2-.48.65-.98 1.4-.98.99 0 1.39.75 1.39 1.86v4.25h2.57z" fill="currentColor"/></svg>
+      </a>
+      <a href="mailto:purnimaadhikari.10july@gmail.com" aria-label="Email" class="social-icon" style="--d:0.2s">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 6.5A1.5 1.5 0 014.5 5h15A1.5 1.5 0 0121 6.5v11a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 17.5v-11z" stroke="currentColor" stroke-width="1.5"/><path d="M4 6.5l8 6.25 8-6.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="scroll-cue mono" aria-hidden="true">SCROLL<span class="scroll-line"></span></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="section-head">
+    <div class="eyebrow mono">01 / ABOUT</div>
+    <h2>Hello, I'm Purnima</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo-wrap">
+      <div class="about-photo">
+        <img src="images/profile_photo.jpeg" alt="Purnima Adhikari">
+      </div>
+      <div class="photo-frame-trace" aria-hidden="true"></div>
+    </div>
+    <div class="about-text">
+      <p>I'm a fourth-year B.E. student in Robotics &amp; Artificial Intelligence at Thapar Institute of Engineering and Technology, Patiala, currently holding an 8.98 CGPA. My work sits at the intersection of biomedical signal processing, computer vision, and applied machine learning — I'm equally comfortable tuning a Random Forest classifier on EMG data as I am wiring up a 3D-printed robotic arm to track coordinates through OpenCV.</p>
+      <p>Over the past two years I've taken that interest from coursework into the lab and onto the page: a summer research internship at IIT Patna building MATLAB/Python pipelines for real-time muscle-signal classification, a vision-guided robotic arm project for marking and drilling tasks, and a first-author IEEE conference paper on multimodal hand gesture recognition, accepted at IATMSI-2026. I work primarily in Python, with TensorFlow, scikit-learn, and OpenCV as daily tools, and I'm now applying that foundation as a Graduate Engineer Trainee at Jindal Steel &amp; Power, learning how robotics and automation operate at industrial scale.</p>
+      <p>What stands out, I think, is the range — I don't just train models, I build the full pipeline from noisy raw signal to a trustworthy decision, hardware included.</p>
+
+      <div class="mission-vision">
+        <div class="mv-card" id="missionCard">
+          <div class="mv-inner">
+            <div class="mv-front">
+              <div class="mv-label mono">MISSION</div>
+              <div class="mv-icon">↻</div>
+            </div>
+            <div class="mv-back">
+              <p>To leverage Artificial Intelligence, Robotics, and Data-Driven Innovation to solve real-world challenges, creating intelligent systems that improve efficiency, enhance decision-making, and generate meaningful impact across industries.</p>
+            </div>
+          </div>
+        </div>
+        <div class="mv-card" id="visionCard">
+          <div class="mv-inner">
+            <div class="mv-front">
+              <div class="mv-label mono">VISION</div>
+              <div class="mv-icon">◎</div>
+            </div>
+            <div class="mv-back">
+              <p>To become a leading AI and Robotics professional who bridges technology and human needs, developing innovative solutions that shape a smarter, more sustainable, and automated future.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-work-buttons">
+        <a href="#experience" class="view-work-btn" style="--i:0">Work Experience<span class="vw-arrow">→</span></a>
+        <a href="#education" class="view-work-btn" style="--i:1">Education<span class="vw-arrow">→</span></a>
+        <a href="#projects" class="view-work-btn" style="--i:2">Projects<span class="vw-arrow">→</span></a>
+        <a href="#skills" class="view-work-btn" style="--i:3">Skills<span class="vw-arrow">→</span></a>
+        <a href="#certifications" class="view-work-btn" style="--i:4">Certifications<span class="vw-arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="section-head">
+    <div class="eyebrow mono">02 / EXPERIENCE</div>
+    <h2>Where the work happened</h2>
+  </div>
+  <div class="exp-list">
+
+    <article class="exp-card">
+      <div class="exp-dark-panel">
+        <div class="exp-duration mono">JUN 2026 — PRESENT</div>
+        <div class="exp-role">Graduate Engineer Trainee (GET) Intern — Robotics</div>
+        <div class="exp-company">Jindal Steel &amp; Power Limited</div>
+      </div>
+      <div class="exp-content">
+        <div class="exp-meta">
+          <span class="badge badge-type">Internship</span>
+          <span class="exp-location mono">Angul, Odisha</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Gaining hands-on exposure to industrial robotics and automation systems used in live manufacturing operations.</li>
+          <li>Observing and understanding robotic workflows, system integration, and production processes in an industrial environment.</li>
+          <li>Learning industry practices related to automation, robotics, and process optimization at scale.</li>
+        </ul>
+        <div class="exp-achievements">
+          <div class="ea-label mono">KEY FOCUS</div>
+          <ul>
+            <li>Bridging academic robotics knowledge with real industrial production-line automation.</li>
+            <li>Building first-hand exposure to plant-scale system integration practices.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="exp-card">
+      <div class="exp-dark-panel">
+        <div class="exp-duration mono">JUN 2025 — JUL 2025</div>
+        <div class="exp-role">Research Intern — EMG-Based Signal Processing</div>
+        <div class="exp-company">Indian Institute of Technology (IIT) Patna</div>
+      </div>
+      <div class="exp-content">
+        <div class="exp-meta">
+          <span class="badge badge-type">Research Internship</span>
+          <span class="exp-location mono">Patna, Bihar</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Processed EMG signals from the Ninapro benchmark dataset for hand-movement classification.</li>
+          <li>Built a MATLAB/Python pipeline for real-time EMG data acquisition, filtering, and segmentation to isolate relevant signal features.</li>
+          <li>Trained and compared multiple classifiers — SVM, k-NN, and Random Forest — across gesture classes.</li>
+        </ul>
+        <div class="exp-achievements">
+          <div class="ea-label mono">KEY ACHIEVEMENTS</div>
+          <ul>
+            <li>Logistic Regression reached ~60% accuracy and Random Forest ~54% on movement classification.</li>
+            <li>Documented the full preprocessing pipeline and classifier performance metrics, supervised by Dr. Jyotindra Narayan, Dept. of Mechanical Engineering.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="exp-card">
+      <div class="exp-dark-panel">
+        <div class="exp-duration mono">JUN 2024 — JUL 2024</div>
+        <div class="exp-role">Experiential Learning Centre (ELC) Intern</div>
+        <div class="exp-company">Vision-Based 3D Printed Robotic Arm Project</div>
+      </div>
+      <div class="exp-content">
+        <div class="exp-meta">
+          <span class="badge badge-type">Internship</span>
+          <span class="exp-location mono">TIET, Patiala</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Assisted with hardware setup of a 3D-printed robotic arm for marking and drilling tasks, ensuring stable assembly.</li>
+          <li>Wrote Python scripts using OpenCV for coordinate detection, enabling precise robotic arm movement.</li>
+          <li>Provided calibration support to maintain consistent accuracy across varied test conditions.</li>
+        </ul>
+        <div class="exp-achievements">
+          <div class="ea-label mono">KEY ACHIEVEMENTS</div>
+          <ul>
+            <li>Delivered a stable, calibrated hardware-software loop linking vision detection directly to arm motion.</li>
+            <li>Maintained consistent positional accuracy across repeated test cycles.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="exp-card">
+      <div class="exp-dark-panel">
+        <div class="exp-duration mono">AUG 2024 — PRESENT</div>
+        <div class="exp-role">Member</div>
+        <div class="exp-company">Youth United, TIET</div>
+      </div>
+      <div class="exp-content">
+        <div class="exp-meta">
+          <span class="badge badge-type">Volunteer / Society</span>
+          <span class="exp-location mono">TIET, Patiala</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Led donation drives as part of Youth United, a Thapar University NGO society, organizing on-campus donation stalls.</li>
+          <li>Mobilized broad student support and secured critical funds for local welfare initiatives.</li>
+          <li>Conceptualized and executed fundraising events to boost donor engagement.</li>
+        </ul>
+        <div class="exp-achievements">
+          <div class="ea-label mono">KEY ACHIEVEMENTS</div>
+          <ul>
+            <li>Streamlined donation collection processes, improving operational efficiency of drives.</li>
+            <li>Significantly enhanced the society's impact on community welfare projects.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="section-head">
+    <div class="eyebrow mono">03 / EDUCATION</div>
+    <h2>Foundations</h2>
+  </div>
+  <div class="edu-grid">
+    <article class="edu-card edu-card-drop">
+      <div class="edu-cap" aria-hidden="true">🎓</div>
+      <div class="edu-degree">Bachelor of Engineering and Technology</div>
+      <div class="edu-field">Robotics and Artificial Intelligence</div>
+      <div class="edu-inst">Thapar Institute of Engineering and Technology, Patiala</div>
+      <div class="edu-duration mono">AUG 2023 — MAY 2027 · FULL-TIME</div>
+      <div class="edu-cgpa">CGPA: 8.98</div>
+      <ul class="edu-highlights">
+        <li>Core focus across robotics systems, machine learning, and AI-driven automation.</li>
+        <li>Coursework spanning signal processing, computer vision, and data science foundations.</li>
+        <li>Third position (AGPA basis) in second-year B.E. Robotics &amp; AI, 2024–2025.</li>
+      </ul>
+    </article>
+    <article class="edu-card edu-card-rise">
+      <div class="edu-cap" aria-hidden="true">🎓</div>
+      <div class="edu-degree">Senior Secondary Schooling (PCM)</div>
+      <div class="edu-field">Physics, Chemistry, Mathematics</div>
+      <div class="edu-inst">Sankalp Academy Senior Secondary School, Kota</div>
+      <div class="edu-duration mono">APR 2022 — MAR 2023 · FULL-TIME</div>
+      <div class="edu-cgpa">Class 12 CBSE: 87%</div>
+      <ul class="edu-highlights">
+        <li>Built the mathematical and physical-sciences foundation for an engineering path.</li>
+        <li>Intensive PCM curriculum preparing for competitive engineering entrance exams.</li>
+        <li>Developed early analytical and problem-solving rigor carried into B.E. coursework.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="section-head">
+    <div class="eyebrow mono">04 / PROJECTS</div>
+    <h2>Signal to motion</h2>
+  </div>
+  <div class="proj-list">
+
+    <article class="proj-card">
+      <div class="proj-dark-panel">
+        <div class="proj-type mono">RESEARCH · PUBLISHED</div>
+        <div class="proj-title">Multimodal Hand Gesture Recognition with Cross-Validated ML Models</div>
+        <div class="proj-duration mono">PUBLISHED MAR 2026</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">First-author IEEE conference paper proposing and evaluating machine learning approaches for accurate hand gesture classification across multiple data modalities, with rigorous cross-validation.</p>
+        <div class="proj-outcomes">
+          <div class="oc-box" style="--i:0"><span class="oc-num mono">01</span><span>Accepted at IEEE IATMSI-2026, ABV-IIITM Gwalior, March 2026</span></div>
+          <div class="oc-box" style="--i:1"><span class="oc-num mono">02</span><span>DOI: 10.1109/IATMSI68868.2026.11465540</span></div>
+          <div class="oc-box" style="--i:2"><span class="oc-num mono">03</span><span>Co-authored with researchers from TIET Patiala, DSEU New Delhi &amp; IIT Patna</span></div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill" style="--i:0">Python</span>
+          <span class="pill" style="--i:1">Cross-Validation</span>
+          <span class="pill" style="--i:2">Multimodal ML</span>
+          <span class="pill" style="--i:3">scikit-learn</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-dark-panel">
+        <div class="proj-type mono">COMPUTER VISION · DEEP LEARNING</div>
+        <div class="proj-title">Face Anti-Spoofing for Facial Recognition</div>
+        <div class="proj-duration mono">PERSONAL PROJECT</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">A facial recognition system built with deep learning that integrates anti-spoofing measures to defend against spoofed faces, optimized to run smoothly in real time.</p>
+        <div class="proj-outcomes">
+          <div class="oc-box" style="--i:0"><span class="oc-num mono">01</span><span>Real-time live face detection with anti-spoofing safeguards</span></div>
+          <div class="oc-box" style="--i:1"><span class="oc-num mono">02</span><span>Model optimized for smooth, low-latency inference</span></div>
+          <div class="oc-box" style="--i:2"><span class="oc-num mono">03</span><span>End-to-end pipeline built with TensorFlow and OpenCV</span></div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill" style="--i:0">Python</span>
+          <span class="pill" style="--i:1">TensorFlow</span>
+          <span class="pill" style="--i:2">OpenCV</span>
+          <span class="pill" style="--i:3">Deep Learning</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-dark-panel">
+        <div class="proj-type mono">ROBOTICS · COMPUTER VISION</div>
+        <div class="proj-title">Vision-Based 3D Printed Robotic Arm for Marking &amp; Drilling</div>
+        <div class="proj-duration mono">JUN 2024 — JUL 2024</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">A 3D-printed robotic arm guided by computer vision, built to perform precise marking and drilling tasks through real-time coordinate detection.</p>
+        <div class="proj-outcomes">
+          <div class="oc-box" style="--i:0"><span class="oc-num mono">01</span><span>OpenCV-based coordinate detection driving robotic arm movement</span></div>
+          <div class="oc-box" style="--i:1"><span class="oc-num mono">02</span><span>Stable hardware assembly for repeatable marking/drilling tasks</span></div>
+          <div class="oc-box" style="--i:2"><span class="oc-num mono">03</span><span>Calibration maintaining consistent accuracy across test conditions</span></div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill" style="--i:0">Python</span>
+          <span class="pill" style="--i:1">OpenCV</span>
+          <span class="pill" style="--i:2">3D Printing</span>
+          <span class="pill" style="--i:3">Robotics</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-dark-panel">
+        <div class="proj-type mono">BIOMEDICAL SIGNAL PROCESSING</div>
+        <div class="proj-title">Classifying Upper Limb Gestures Using EMG &amp; Supervised Learning</div>
+        <div class="proj-duration mono">PERSONAL PROJECT</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">EMG signal classification pipeline using the Ninapro DB1 dataset, comparing Random Forest, Logistic Regression, and k-NN classifiers for upper-limb gesture recognition.</p>
+        <div class="proj-outcomes">
+          <div class="oc-box" style="--i:0"><span class="oc-num mono">01</span><span>97% accuracy achieved with Random Forest classifier</span></div>
+          <div class="oc-box" style="--i:1"><span class="oc-num mono">02</span><span>89% accuracy with Logistic Regression, 78% with k-NN</span></div>
+          <div class="oc-box" style="--i:2"><span class="oc-num mono">03</span><span>Sliding-window preprocessing with time-domain feature extraction</span></div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill" style="--i:0">Python</span>
+          <span class="pill" style="--i:1">NumPy / Pandas</span>
+          <span class="pill" style="--i:2">scikit-learn</span>
+          <span class="pill" style="--i:3">Ninapro DB1</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="section-head">
+    <div class="eyebrow mono">05 / SKILLS</div>
+    <h2>Toolkit</h2>
+  </div>
+  <div class="skills-grid">
+
+    <div class="skill-cat" style="--i:0">
+      <div class="skill-cat-head"><span class="skill-cat-icon">⌨</span><span>Programming Languages</span></div>
+      <div class="skill-row" data-pct="88"><span class="skill-name">Python</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="72"><span class="skill-name">C / C++</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+    <div class="skill-cat" style="--i:1">
+      <div class="skill-cat-head"><span class="skill-cat-icon">◈</span><span>AI / ML Technologies</span></div>
+      <div class="skill-row" data-pct="86"><span class="skill-name">Machine Learning</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="80"><span class="skill-name">Deep Learning</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="84"><span class="skill-name">Image Processing</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="78"><span class="skill-name">NLP</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+    <div class="skill-cat" style="--i:2">
+      <div class="skill-cat-head"><span class="skill-cat-icon">▦</span><span>Frameworks</span></div>
+      <div class="skill-row" data-pct="83"><span class="skill-name">TensorFlow</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="87"><span class="skill-name">Scikit-learn</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="74"><span class="skill-name">XGBoost</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="70"><span class="skill-name">Hugging Face Transformers</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+    <div class="skill-cat" style="--i:3">
+      <div class="skill-cat-head"><span class="skill-cat-icon">∿</span><span>Libraries &amp; Tools</span></div>
+      <div class="skill-row" data-pct="89"><span class="skill-name">NumPy / Pandas</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="85"><span class="skill-name">OpenCV</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="81"><span class="skill-name">Matplotlib / Seaborn</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="80"><span class="skill-name">VS Code / Jupyter</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+    <div class="skill-cat" style="--i:4">
+      <div class="skill-cat-head"><span class="skill-cat-icon">✦</span><span>Soft Skills</span></div>
+      <div class="skill-row" data-pct="90"><span class="skill-name">Communication &amp; Presentation</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="85"><span class="skill-name">Leadership</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="87"><span class="skill-name">Problem Solving</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="83"><span class="skill-name">Time Management</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+    <div class="skill-cat" style="--i:5">
+      <div class="skill-cat-head"><span class="skill-cat-icon">語</span><span>Languages</span></div>
+      <div class="skill-row" data-pct="95"><span class="skill-name">English</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+      <div class="skill-row" data-pct="98"><span class="skill-name">Hindi</span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-pct mono">0%</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications">
+  <div class="section-head">
+    <div class="eyebrow mono">06 / CERTIFICATIONS</div>
+    <h2>Verified &amp; recognized</h2>
+  </div>
+  <div class="cert-grid">
+
+    <article class="cert-card" style="--rot:-1.4deg; --i:0">
+      <div class="cert-img-wrap">
+        <img src="images/ieee_certificate-1.jpg" alt="IEEE IATMSI-2026 Certificate of Authorship and Acceptance">
+      </div>
+      <div class="cert-info">
+        <span class="badge badge-provider">IEEE · IATMSI-2026</span>
+        <div class="cert-name">Certificate of Authorship &amp; Acceptance</div>
+        <div class="cert-issuer mono">IEEE MP Section &amp; ABV-IIITM Gwalior · Mar 2026</div>
+      </div>
+    </article>
+
+    <article class="cert-card" style="--rot:1.1deg; --i:1">
+      <div class="cert-img-wrap">
+        <img src="images/internship_letter_iitp.jpeg" alt="IIT Patna Internship Certificate">
+      </div>
+      <div class="cert-info">
+        <span class="badge badge-provider">IIT Patna</span>
+        <div class="cert-name">Summer Research Internship Certificate</div>
+        <div class="cert-issuer mono">Dept. of Mechanical Engineering · Jun–Jul 2025</div>
+      </div>
+    </article>
+
+    <article class="cert-card" style="--rot:-0.8deg; --i:2">
+      <div class="cert-img-wrap">
+        <img src="images/certificate_merit.jpeg" alt="Thapar Institute Certificate of Merit">
+      </div>
+      <div class="cert-info">
+        <span class="badge badge-provider">TIET Patiala</span>
+        <div class="cert-name">Certificate of Merit — 3rd Position, B.E. Robotics &amp; AI</div>
+        <div class="cert-issuer mono">Academic Year 2024–2025</div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements">
+  <div class="section-head">
+    <div class="eyebrow mono">07 / ACHIEVEMENTS</div>
+    <h2>Achievements &amp; Recognition</h2>
+    <p class="ach-sub">Milestones from the lab bench to the conference podium.</p>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-box"><span class="stat-num mono" data-target="2">0</span><span class="stat-label mono">+ Years Experience</span></div>
+    <div class="stat-box"><span class="stat-num mono" data-target="1">0</span><span class="stat-label mono">IEEE Publication</span></div>
+    <div class="stat-box"><span class="stat-num mono" data-target="4">0</span><span class="stat-label mono">Projects</span></div>
+    <div class="stat-box"><span class="stat-num mono" data-target="3">0</span><span class="stat-label mono">Certificates</span></div>
+  </div>
+
+  <div class="ach-grid">
+    <article class="ach-card">
+      <span class="badge badge-academic">Academic</span>
+      <div class="ach-year mono">2024 – 2025</div>
+      <div class="ach-title">Certificate of Merit — 3rd Position</div>
+      <div class="ach-inst">Thapar Institute of Engineering and Technology, Patiala</div>
+      <p class="ach-desc">Secured 3rd position on the basis of AGPA in 2nd Year B.E. Robotics and Artificial Intelligence.</p>
+    </article>
+    <article class="ach-card">
+      <span class="badge badge-professional">Professional</span>
+      <div class="ach-year mono">March 2026</div>
+      <div class="ach-title">First-Author IEEE Conference Paper</div>
+      <div class="ach-inst">IEEE IATMSI-2026, ABV-IIITM Gwalior</div>
+      <p class="ach-desc">Authored and presented "Multimodal Hand Gesture Recognition with Cross-Validated Machine Learning Models," accepted for publication.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="section-head">
+    <div class="eyebrow mono">08 / CONTACT</div>
+    <h2>Let's Talk</h2>
+  </div>
+  <div class="contact-grid">
+
+    <form class="contact-form" id="contactForm">
+      <div class="field-group">
+        <input type="text" id="cf-name" required>
+        <label for="cf-name">Full Name</label>
+        <span class="field-underline"></span>
+      </div>
+      <div class="field-group">
+        <input type="email" id="cf-email" required>
+        <label for="cf-email">Email Address</label>
+        <span class="field-underline"></span>
+      </div>
+      <div class="field-group">
+        <input type="text" id="cf-subject" required>
+        <label for="cf-subject">Subject</label>
+        <span class="field-underline"></span>
+      </div>
+      <div class="field-group field-group-textarea">
+        <textarea id="cf-message" rows="5" required></textarea>
+        <label for="cf-message">Message</label>
+        <span class="field-underline"></span>
+      </div>
+      <button type="submit" class="btn btn-primary btn-send" id="sendBtn">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <a class="info-row" href="mailto:purnimaadhikari.10july@gmail.com">
+        <span class="info-icon">✉</span>
+        <span><span class="info-label mono">EMAIL</span><span class="info-value">purnimaadhikari.10july@gmail.com</span></span>
+      </a>
+      <a class="info-row" href="tel:+918824299102">
+        <span class="info-icon">☎</span>
+        <span><span class="info-label mono">PHONE</span><span class="info-value">+91 88242 99102</span></span>
+      </a>
+      <div class="info-row info-row-static">
+        <span class="info-icon">⌖</span>
+        <span><span class="info-label mono">LOCATION</span><span class="info-value">Patiala, Punjab, India</span></span>
+      </div>
+      <a class="info-row" href="https://www.linkedin.com/in/purnima-adhikari-b15166296" target="_blank" rel="noopener">
+        <span class="info-icon">in</span>
+        <span><span class="info-label mono">LINKEDIN</span><span class="info-value">purnima-adhikari</span></span>
+      </a>
+      <a class="info-row" href="https://github.com/Purnima240" target="_blank" rel="noopener">
+        <span class="info-icon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.221-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.026 2.747-1.026.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="currentColor"/></svg></span>
+        <span><span class="info-label mono">GITHUB</span><span class="info-value">Purnima240</span></span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Purnima Adhikari</div>
+    <div class="footer-tagline mono">Turning signal into motion — one model, one robot arm at a time.</div>
+    <div class="footer-socials">
+      <a href="https://github.com/Purnima240" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.221-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.026 2.747-1.026.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/purnima-adhikari-b15166296" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8.34 18.34V10H5.67v8.34h2.67zM7 8.6a1.54 1.54 0 100-3.08 1.54 1.54 0 000 3.08zM18.34 18.34v-4.6c0-2.46-1.31-3.6-3.06-3.6-1.41 0-2.04.78-2.39 1.32v-1.13h-2.66c.03.7 0 8.01 0 8.01h2.66v-4.48c0-.24.02-.48.09-.65.2-.48.65-.98 1.4-.98.99 0 1.39.75 1.39 1.86v4.25h2.57z" fill="currentColor"/></svg>
+      </a>
+      <a href="mailto:purnimaadhikari.10july@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 6.5A1.5 1.5 0 014.5 5h15A1.5 1.5 0 0121 6.5v11a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 17.5v-11z" stroke="currentColor" stroke-width="1.5"/><path d="M4 6.5l8 6.25 8-6.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="footer-copyright mono">© 2026 Purnima Adhikari</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
